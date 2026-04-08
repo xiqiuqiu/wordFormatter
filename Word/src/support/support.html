@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hans">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>公文助手支援頁</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #f6f3ec;
+      color: #1f2937;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      color: #8b1e1e;
+      font-size: 34px;
+    }
+
+    p {
+      line-height: 1.7;
+      margin: 0 0 16px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5ded2;
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-top: 20px;
+      box-shadow: 0 10px 30px rgba(60, 47, 34, 0.06);
+    }
+
+    ul {
+      padding-left: 20px;
+      line-height: 1.8;
+      margin: 12px 0 0;
+    }
+
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>公文助手 (GB/T 9704)</h1>
+    <p>這是 Word 外掛的支援頁，用於正式分發時在 Office 安裝資訊中提供說明與支援連結。</p>
+
+    <section class="card">
+      <strong>功能概覽</strong>
+      <ul>
+        <li>一鍵套用 GB/T 9704 公文格式</li>
+        <li>自動設定頁邊距與 22 行 x 28 字版心</li>
+        <li>依標題層級套用字型、字級與行距</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <strong>部署說明</strong>
+      <ul>
+        <li>本頁與外掛前端檔案可部署到 Cloudflare Workers Static Assets。</li>
+        <li>正式分發時，請使用產出的 <code>dist/manifest.xml</code> 進行集中部署或共享目錄安裝。</li>
+      </ul>
+    </section>
+  </main>
+</body>
+
+</html>

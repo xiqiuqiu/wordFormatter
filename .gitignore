@@ -1,0 +1,10 @@
+Word/node_modules/
+Word/dist/
+Word/.wrangler/
+Word/WordFormatter-package.zip
+Word/distribution/manifest.xml
+Word/distribution/Launch-WordFormatter.docx
+WordFormatter-package/
+WordFormatter-package.zip
+.playwright-mcp/
+*.log
