@@ -1,9 +1,10 @@
 {
-  "name": "office-addin-taskpane-react",
+  "name": "wordformatter",
   "version": "0.0.1",
+  "description": "Word Web Add-in for GB/T 9704 document formatting",
   "repository": {
     "type": "git",
-    "url": "https://github.com/OfficeDev/Office-Addin-TaskPane-React.git"
+    "url": "https://github.com/xiqiuqiu/wordFormatter.git"
   },
   "license": "MIT",
   "config": {
